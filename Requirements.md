@@ -11,14 +11,16 @@ Create a website where people can request any service (such as plumbing, electri
       - Fields that need to be filled when an account is created:
           - Email & recoveryEmail
           - Password
-          - firstName & lastName
+          - firstName, middleName & lastName
           - phoneNumber & alternativePhoneNumber
           - Attachments:
             - ID
             - Proof of address
           - Profile picture
       - Workers have an option to add their services:
+        - Name
         - Description
+        - Category
         - 2 Photos (MAX)
         - Hours 
         - Location & radius
