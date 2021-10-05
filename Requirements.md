@@ -9,17 +9,17 @@ Create a website where people can request any service (such as plumbing, electri
 1. Have a sign up view for users and service providers
     - Service providers:
       - Fields that need to be filled when an account is created:
-          - Email
+          - Email & recoveryEmail
           - Password
-          - Name
-          - Phone number
+          - firstName & lastName
+          - phoneNumber & alternativePhoneNumber
           - Attachments:
             - ID
             - Proof of address
+          - Profile picture
       - Workers have an option to add their services:
         - Description
         - 2 Photos (MAX)
-        - Profile picture
         - Hours 
         - Location & radius
         - Service fee:
